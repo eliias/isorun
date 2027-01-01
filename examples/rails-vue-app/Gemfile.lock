@@ -141,13 +141,13 @@ GEM
       timeout
     net-smtp (0.5.0)
       net-protocol
-    nio4r (2.7.3)
+    nio4r (2.8.1)
     nokogiri (1.19.7-arm64-darwin)
       racc (~> 1.4)
     nokogiri (1.19.7-x86_64-linux-gnu)
       racc (~> 1.4)
     public_suffix (5.0.0)
-    puma (5.6.9)
+    puma (7.2.3)
       nio4r (~> 2.0)
     racc (1.8.1)
     rack (2.2.25)
@@ -246,7 +246,7 @@ DEPENDENCIES
   isorun!
   jbuilder
   jsbundling-rails
-  puma (~> 5.6)
+  puma (~> 7.2)
   rails (~> 7.0.8)
   redis (~> 4.0)
   selenium-webdriver
